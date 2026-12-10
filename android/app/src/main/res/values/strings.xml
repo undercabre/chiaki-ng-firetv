@@ -150,7 +150,7 @@
     <string name="preferences_import_settings_phone_summary">Send the JSON exported by Chiaki on Android from your phone</string>
     <string name="no_app_for_action">No app on this device can do that.</string>
 
-    <string name="bitrate_dialog_help">← → ±1 Mbps · L1 / R1 ±10 Mbps · number keys of the remote type the value.\nAutomatic: %d kbps. Fire TV Stick Lite on Wi-Fi: try 8 to 20 Mbps.</string>
+    <string name="bitrate_dialog_help">← → ±1 Mbps · L1 / R1 ±10 Mbps · number keys of the remote type the value.\nAutomatic: %d kbps. Xiaomi TV Pro: 20 Mbps on 5 GHz Wi-Fi, up to 30-40 wired.</string>
     <string name="bitrate_dialog_auto">Automatic</string>
     <string name="stream_menu_bitrate">Bitrate: %d Mbps (change and reconnect)</string>
     <string name="stream_bitrate_title">Bitrate (the stream reconnects)</string>
@@ -171,9 +171,9 @@
 
     <string name="stream_menu_send_create">Press Create</string>
     <string name="action_apply">Apply</string>
-    <string name="preferences_firetv_profile_title">Restore optimal values (Fire TV Stick Lite + PS5)</string>
-    <string name="preferences_firetv_profile_summary">1080p · 60 fps · H265 · 10 Mbps · Create = touchpad</string>
-    <string name="preferences_firetv_profile_confirm">Set 1080p, 60 fps, H265, 10 Mbps and Create as touchpad? Your current values for these settings will be replaced.</string>
+    <string name="preferences_firetv_profile_title">Restore optimal values (Xiaomi TV Pro + PS5)</string>
+    <string name="preferences_firetv_profile_summary">1080p · 60 fps · H265 · 20 Mbps · Create = touchpad</string>
+    <string name="preferences_firetv_profile_confirm">Set 1080p, 60 fps, H265, 20 Mbps and Create as touchpad? Your current values for these settings will be replaced.</string>
 
     <string name="preferences_low_latency_title">Low latency video decoder</string>
     <string name="preferences_low_latency_summary">Asks the Fire TV decoder for realtime mode and always shows the newest frame. Turn it off only if the picture breaks</string>

@@ -149,7 +149,7 @@
     <string name="preferences_import_settings_phone_title">Importar ajustes desde el móvil</string>
     <string name="preferences_import_settings_phone_summary">Envía desde el móvil el JSON exportado por Chiaki en Android</string>
     <string name="no_app_for_action">Ninguna aplicación de este dispositivo puede hacerlo.</string>
-    <string name="bitrate_dialog_help">← → ±1 Mbps · L1 / R1 ±10 Mbps · las teclas numéricas del mando a distancia escriben el valor.\nAutomático: %d kbps. Fire TV Stick Lite por wifi: prueba entre 8 y 20 Mbps.</string>
+    <string name="bitrate_dialog_help">← → ±1 Mbps · L1 / R1 ±10 Mbps · las teclas numéricas del mando a distancia escriben el valor.\nAutomático: %d kbps. Xiaomi TV Pro: 20 Mbps por wifi 5 GHz, hasta 30-40 por cable.</string>
     <string name="bitrate_dialog_auto">Automático</string>
     <string name="stream_menu_bitrate">Bitrate: %d Mbps (cambiar y reconectar)</string>
     <string name="stream_bitrate_title">Bitrate (la partida se reconecta)</string>
@@ -169,9 +169,9 @@
     <string name="preferences_touchpad_alt_l3r3">L3 + R3 a la vez = panel táctil</string>
     <string name="stream_menu_send_create">Pulsar Create</string>
     <string name="action_apply">Aplicar</string>
-    <string name="preferences_firetv_profile_title">Restaurar valores óptimos (Fire TV Stick Lite + PS5)</string>
-    <string name="preferences_firetv_profile_summary">1080p · 60 fps · H265 · 10 Mbps · Create = panel táctil</string>
-    <string name="preferences_firetv_profile_confirm">¿Poner 1080p, 60 fps, H265, 10 Mbps y Create como panel táctil? Se sustituirán tus valores actuales de estos ajustes.</string>
+    <string name="preferences_firetv_profile_title">Restaurar valores óptimos (Xiaomi TV Pro + PS5)</string>
+    <string name="preferences_firetv_profile_summary">1080p · 60 fps · H265 · 20 Mbps · Create = panel táctil</string>
+    <string name="preferences_firetv_profile_confirm">¿Poner 1080p, 60 fps, H265, 20 Mbps y Create como panel táctil? Se sustituirán tus valores actuales de estos ajustes.</string>
     <string name="preferences_low_latency_title">Decodificador de baja latencia</string>
     <string name="preferences_low_latency_summary">Pide al decodificador de la Fire TV el modo tiempo real y muestra siempre el fotograma más reciente. Desactívalo solo si la imagen se rompe</string>
     <string name="preferences_force_60hz_title">60 Hz en la tele durante la partida</string>

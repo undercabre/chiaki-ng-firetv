@@ -61,7 +61,7 @@ Atajo: si ya usas Chiaki en un móvil Android, exporta los ajustes allí y enví
 - Botón PS: Fire OS puede capturarlo para ir al inicio. Usa «Pulsar botón PS» en el menú.
 - 1080p requiere PS5 o PS4 Pro. Con una PS4 normal, baja a 720p en Ajustes.
 - H265 solo funciona con PS5. Las Fire TV Stick 4K/4K Max lo decodifican por hardware; los modelos básicos más antiguos pueden ir mejor con H264.
-- Usa wifi de 5 GHz o, mejor, el adaptador Ethernet de Amazon. Empieza con 10-15 Mbps.
+- Usa wifi de 5 GHz o, mejor, cable Ethernet. El perfil empieza en 20 Mbps.
 
 ## Compilar
 
@@ -86,22 +86,24 @@ Añade en GitHub (*Settings → Secrets and variables → Actions*): `CHIAKI_KEY
 
 AGPL-3.0, como chiaki-ng. Si distribuyes el APK, publica también el código fuente de tu fork.
 
-## Fire TV Stick Lite
+## Xiaomi TV Pro 55" 2026 (L55MB-FPVEU)
 
-Fire OS 7 (Android 9), 1 GB de RAM, salida máxima 1080p y wifi 5 GHz.
+Tele con Fire TV integrado y panel 4K QLED. Es el perfil por defecto desde la 1.4.0 y sustituye al de la Fire TV Stick Lite.
 
-- Resolución: 1080p con PS5, 720p con PS4 normal. No pidas más de lo que la tele recibe.
-- Códec: H265 con PS5 (menos ancho de banda a igual calidad), H264 con PS4.
-- Bitrate: empieza en 10-15 Mbps por wifi 5 GHz. Si hay cortes o artefactos, baja de 2 en 2 desde el menú en partida. Por encima de ~25 Mbps la Lite no suele ganar calidad.
-- El kernel no trae el driver del DualSense: comprueba el mapeo en la Prueba del mando y configura el panel táctil en Ajustes.
+- Resolución: 1080p, el máximo que ofrece Remote Play en esta app. La tele lo escala a 4K.
+- 60 fps. Si el panel va a 60 o 120 Hz se deja como está, porque 120 Hz muestra antes cada fotograma. Si va a 50 Hz, pasa a 60 Hz durante la partida.
+- Códec: H265 con PS5, H264 con PS4.
+- Bitrate: 20 Mbps por defecto. En 55" los 10 Mbps de la Lite se notan en sombras y degradados. Por cable Ethernet puedes subir a 30-40 Mbps. Por wifi 5 GHz quédate en 15-25. Si ves cortes, baja de 5 en 5 desde el menú en partida.
+- Activa el **Modo juego** de la tele en los ajustes de imagen. Sin él, el procesado de imagen añade fácilmente 50-100 ms, más de lo que ahorra esta app.
+- Mando: puede que esta versión de Fire OS ya traiga el driver del DualSense. El mapeo «Automático» detecta los dos casos. Compruébalo igualmente en la Prueba del mando.
 
 ## Latencia mínima
 
 Activado por defecto:
 
-- **Decodificador de baja latencia**: pide al chip el modo tiempo real (claves estándar de Android y de los fabricantes conocidos) y muestra siempre el fotograma más reciente, descartando los atrasados. Si el chip rechaza la configuración, la app vuelve sola al modo normal. En el chip MediaTek de la Lite no hay clave documentada: lo que más ayuda es el descarte de fotogramas atrasados.
+- **Decodificador de baja latencia**: pide al chip el modo tiempo real (claves estándar de Android y de los fabricantes conocidos) y muestra siempre el fotograma más reciente, descartando los atrasados. Si el chip rechaza la configuración, la app vuelve sola al modo normal. Desde Android 11 se usa además la clave estándar `low-latency`, si el chip la admite.
 - **Fotogramas sin trocear**: búferes de entrada del tamaño de un fotograma completo.
-- **60 Hz en la tele**: si la Fire TV emite a 50 Hz, cambia a 60 Hz durante la partida (evita tirones y un fotograma de retraso).
+- **60 Hz en la tele**: si el panel está a 50 Hz (u otra frecuencia que no sea múltiplo de 60), cambia a 60 Hz durante la partida (evita tirones y un fotograma de retraso).
 - El mando se envía a la consola en cuanto cambia (sin intervalos).
 
 Para medir: menú en partida → **Mostrar estadísticas**. Lo que conviene ver:

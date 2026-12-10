@@ -71,17 +71,18 @@ class Preferences(context: Context)
 		set(value) { sharedPreferences.edit().putString(controllerMappingKey, value.value).apply() }
 
 	/**
-	 * Optimal setup for the owner's hardware: Fire TV Stick Lite (1080p max, H265 decoder,
-	 * no DualSense driver in Fire OS 7) + PS5 over Wi-Fi of unknown band.
+	 * Optimal setup for the owner's hardware: Xiaomi TV Pro 55" 2026 Fire TV (L55MB-FPVEU,
+	 * 4K panel, Fire OS 8) + PS5. 1080p is the highest preset Remote Play offers here,
+	 * the TV upscales it to 4K. 60 fps + 60 Hz panel mode keep latency lowest.
 	 * Bump PROFILE_VERSION to re-apply it once on installed devices after an update.
 	 */
 	object FireTvProfile
 	{
-		const val PROFILE_VERSION = 2 // 2: low latency decoder + 60 Hz
+		const val PROFILE_VERSION = 3 // 3: Xiaomi TV Pro 2026 (replaces Fire TV Stick Lite)
 		val resolution = Resolution.RES_1080P
 		val fps = FPS.FPS_60
 		val codec = Codec.CODEC_H265
-		const val BITRATE_KBPS = 10000 // safe on 2.4 GHz and 5 GHz Wi-Fi, raise it from the in-stream menu if smooth
+		const val BITRATE_KBPS = 20000 // 55" 4K panel shows compression; fine on 5 GHz Wi-Fi or Ethernet, lower it from the in-stream menu if it stutters
 		val touchpadAlt = Gamepad.TouchpadAlt.CREATE
 	}
 

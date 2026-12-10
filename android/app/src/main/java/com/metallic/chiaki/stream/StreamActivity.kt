@@ -191,6 +191,10 @@ class StreamActivity : AppCompatActivity()
 		@Suppress("DEPRECATION")
 		val display = windowManager.defaultDisplay
 		val current = display.mode
+		// 60 or 120 Hz already shows 60 fps evenly, and 120 Hz has a shorter scanout: keep it.
+		val ratio = current.refreshRate / 60f
+		if(ratio >= 0.98f && kotlin.math.abs(ratio - kotlin.math.round(ratio)) < 0.02f)
+			return
 		val best = display.supportedModes
 			.filter { it.physicalWidth == current.physicalWidth && it.physicalHeight == current.physicalHeight }
 			.minByOrNull { kotlin.math.abs(it.refreshRate - 60f) } ?: return
